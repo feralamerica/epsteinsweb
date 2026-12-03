@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-02T10:57+00:00",
+ "updated": "2026-12-03T13:32+00:00",
  "items": [
   {
-   "ts": "2026-12-01T23:52:49+00:00",
-   "date": "Dec 1",
-   "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+   "ts": "2026-12-03T13:19:18+00:00",
+   "date": "Dec 3",
+   "title": "Donald Trump Has Ruined Conspiracy Theories",
    "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+   "url": "https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html"
   },
   {
-   "ts": "2026-12-01T23:04:05+00:00",
-   "date": "Dec 1",
-   "title": "House passes second Epstein files transparency bill",
+   "ts": "2026-12-02T21:31:29+00:00",
+   "date": "Dec 2",
+   "title": "US Senate passes bill to compel release of more Epstein documents",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-02T21:12:52+00:00",
+   "date": "Dec 2",
+   "title": "US judge signs off on settlement of up to $35m for Epstein survivors",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii"
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement"
   },
   {
-   "ts": "2026-12-01T18:23:50-05:00",
-   "date": "Dec 1",
-   "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
+   "ts": "2026-12-02T20:31:16+00:00",
+   "date": "Dec 2",
+   "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
+  },
+  {
+   "ts": "2026-12-02T19:43:21+00:00",
+   "date": "Dec 2",
+   "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
+  },
+  {
+   "ts": "2026-12-02T18:45:17-05:00",
+   "date": "Dec 2",
+   "title": "News Wrap: Congress approves bill to force release of more Epstein records",
    "source": "PBS News",
-   "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records"
+   "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
   },
   {
-   "ts": "2026-12-01T18:14:12-05:00",
-   "date": "Dec 1",
-   "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+   "ts": "2026-12-02T18:34:30-05:00",
+   "date": "Dec 2",
+   "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+  },
+  {
+   "ts": "2026-12-02T14:11:42-05:00",
+   "date": "Dec 2",
+   "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
    "source": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
-  },
-  {
-   "ts": "2026-12-01T13:28:44+00:00",
-   "date": "Dec 1",
-   "title": "Murdoch Humiliates Trump After Epstein Lawsuit Tossed",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/rupert-murdoch-humiliates-trump-after-jeffrey-epstein-lawsuit-tossed"
-  },
-  {
-   "ts": "2026-12-01T11:15:00+00:00",
-   "date": "Dec 1",
-   "title": "Newsom Roasts Melania’s Hologram Christmas Tree With Epstein Reminder",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/gavin-newsom-roasts-melania-trumps-hologram-xmas-tree-with-epstein-reminder"
-  },
-  {
-   "ts": "2026-11-29T19:25:47+00:00",
-   "date": "Nov 29",
-   "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage"
-  },
-  {
-   "ts": "2026-11-28T12:00:39+00:00",
-   "date": "Nov 28",
-   "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement"
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
   }
  ]
 }
