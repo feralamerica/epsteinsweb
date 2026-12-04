@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-03T13:32+00:00",
+ "updated": "2026-12-04T08:38+00:00",
  "items": [
   {
-   "ts": "2026-12-03T13:19:18+00:00",
+   "ts": "2026-12-04T05:00:36+00:00",
+   "date": "Dec 4",
+   "title": "Trump faces the Epstein files … again: podcast",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast"
+  },
+  {
+   "ts": "2026-12-03T22:55:32+00:00",
    "date": "Dec 3",
    "title": "Donald Trump Has Ruined Conspiracy Theories",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html"
+  },
+  {
+   "ts": "2026-12-03T15:45:21+00:00",
+   "date": "Dec 3",
+   "title": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/culture/2026/dec/03/jimmy-kimmel-epstein-files-trump"
   },
   {
    "ts": "2026-12-02T21:31:29+00:00",
@@ -30,32 +44,18 @@
    "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
   },
   {
-   "ts": "2026-12-02T19:43:21+00:00",
-   "date": "Dec 2",
-   "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
-  },
-  {
-   "ts": "2026-12-02T18:45:17-05:00",
-   "date": "Dec 2",
-   "title": "News Wrap: Congress approves bill to force release of more Epstein records",
-   "source": "PBS News",
-   "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
-  },
-  {
-   "ts": "2026-12-02T18:34:30-05:00",
-   "date": "Dec 2",
-   "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
-   "source": "ABC News",
-   "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
-  },
-  {
    "ts": "2026-12-02T14:11:42-05:00",
    "date": "Dec 2",
    "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+  },
+  {
+   "ts": "2026-12-02T03:55:24+00:00",
+   "date": "Dec 2",
+   "title": "Four Republicans Who Voted Against Epstein Files Act Revealed",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/four-republicans-who-voted-against-epstein-files-act-revealed"
   }
  ]
 }
