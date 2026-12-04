@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T08:38+00:00",
+ "updated": "2026-12-04T18:03+00:00",
  "items": [
+  {
+   "ts": "2026-12-04T17:11:04+00:00",
+   "date": "Dec 4",
+   "title": "Trump Cornered on Whether He Will Keep Epstein Files Secret",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-cornered-on-whether-he-will-keep-epstein-files-secret"
+  },
+  {
+   "ts": "2026-12-04T12:00:53+00:00",
+   "date": "Dec 4",
+   "title": "Trump faces the Epstein files … again | Politics Weekly America",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/video/2026/dec/04/trump-faces-the-epstein-files-again-politics-weekly-america"
+  },
   {
    "ts": "2026-12-04T05:00:36+00:00",
    "date": "Dec 4",
@@ -9,11 +23,18 @@
    "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast"
   },
   {
-   "ts": "2026-12-03T22:55:32+00:00",
+   "ts": "2026-12-03T18:19:02+00:00",
    "date": "Dec 3",
-   "title": "Donald Trump Has Ruined Conspiracy Theories",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html"
+   "title": "CNN Data Guru Exposes Trump’s Epic Epstein ‘Error’",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/cnn-data-guru-harry-enten-exposes-trumps-epic-epstein-error"
+  },
+  {
+   "ts": "2026-12-03T16:26:12+00:00",
+   "date": "Dec 3",
+   "title": "Top Trump Goon Blocks Reporter Exposing Epstein Tie",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/howard-lutnick-blocks-reporter-exposing-epstein-tie"
   },
   {
    "ts": "2026-12-03T15:45:21+00:00",
@@ -30,32 +51,11 @@
    "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "ts": "2026-12-02T21:12:52+00:00",
-   "date": "Dec 2",
-   "title": "US judge signs off on settlement of up to $35m for Epstein survivors",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement"
-  },
-  {
    "ts": "2026-12-02T20:31:16+00:00",
    "date": "Dec 2",
    "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
-  },
-  {
-   "ts": "2026-12-02T14:11:42-05:00",
-   "date": "Dec 2",
-   "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
-  },
-  {
-   "ts": "2026-12-02T03:55:24+00:00",
-   "date": "Dec 2",
-   "title": "Four Republicans Who Voted Against Epstein Files Act Revealed",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/four-republicans-who-voted-against-epstein-files-act-revealed"
   }
  ]
 }
