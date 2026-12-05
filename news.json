@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:01+00:00",
+ "updated": "2026-12-05T09:09+00:00",
  "items": [
   {
    "ts": "2026-12-04T21:31:20+00:00",
@@ -7,13 +7,6 @@
    "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files"
-  },
-  {
-   "ts": "2026-12-04T17:11:04+00:00",
-   "date": "Dec 4",
-   "title": "Trump Cornered on Whether He Will Keep Epstein Files Secret",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/trump-cornered-on-whether-he-will-keep-epstein-files-secret"
   },
   {
    "ts": "2026-12-04T12:00:53+00:00",
@@ -30,13 +23,6 @@
    "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast"
   },
   {
-   "ts": "2026-12-02T21:31:29+00:00",
-   "date": "Dec 2",
-   "title": "US Senate passes bill to compel release of more Epstein documents",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "ts": "2026-12-02T20:31:16+00:00",
    "date": "Dec 2",
    "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
@@ -44,11 +30,25 @@
    "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
   },
   {
+   "ts": "2026-12-02T03:55:24+00:00",
+   "date": "Dec 2",
+   "title": "Four Republicans Who Voted Against Epstein Files Act Revealed",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/four-republicans-who-voted-against-epstein-files-act-revealed"
+  },
+  {
    "ts": "2026-12-01T23:52:49+00:00",
    "date": "Dec 1",
    "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+  },
+  {
+   "ts": "2026-12-01T13:28:44+00:00",
+   "date": "Dec 1",
+   "title": "Murdoch Humiliates Trump After Epstein Lawsuit Tossed",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/rupert-murdoch-humiliates-trump-after-jeffrey-epstein-lawsuit-tossed"
   },
   {
    "ts": "2026-11-26T21:40:10+00:00",
