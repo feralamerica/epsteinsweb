@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T11:11+00:00",
+ "updated": "2026-12-13T02:58+00:00",
  "items": [
+  {
+   "ts": "2026-12-12T20:27:08+00:00",
+   "date": "Dec 12",
+   "title": "‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html"
+  },
   {
    "ts": "2026-12-11T03:47:55+00:00",
    "date": "Dec 11",
@@ -42,13 +49,6 @@
    "title": "Trump faces the Epstein files … again: podcast",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast"
-  },
-  {
-   "ts": "2026-12-02T20:31:16+00:00",
-   "date": "Dec 2",
-   "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
   }
  ]
 }
