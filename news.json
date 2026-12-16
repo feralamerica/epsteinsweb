@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T01:16+00:00",
+ "updated": "2026-12-16T12:29+00:00",
  "items": [
+  {
+   "ts": "2026-12-16T11:00:00+00:00",
+   "date": "Dec 16",
+   "title": "Trump faces down veto deadline on Epstein files bill",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
+  },
   {
    "ts": "2026-12-15T20:55:51+00:00",
    "date": "Dec 15",
@@ -14,13 +21,6 @@
    "title": "‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html"
-  },
-  {
-   "ts": "2026-12-15T17:59:58-05:00",
-   "date": "Dec 15",
-   "title": "Rep. James Comer on his campaign for Kentucky governor, new Epstein files bill",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/video/rep-james-comer-on-his-campaign-for-kentucky-governor-the-epstein-transparency-act/"
   },
   {
    "ts": "2026-12-15T08:03:03-05:00",
