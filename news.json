@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-16T12:29+00:00",
+ "updated": "2026-12-16T21:46+00:00",
  "items": [
   {
-   "ts": "2026-12-16T11:00:00+00:00",
+   "ts": "2026-12-16T20:57:44+00:00",
    "date": "Dec 16",
-   "title": "Trump faces down veto deadline on Epstein files bill",
+   "title": "New Epstein files bill set to become law, despite Trump inaction",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+  },
+  {
+   "ts": "2026-12-16T20:32:15+00:00",
+   "date": "Dec 16",
+   "title": "Watch live: Massie speaks as clock ticks for Trump move on second Epstein files bill",
    "source": "The Hill",
-   "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
+   "url": "https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference/"
+  },
+  {
+   "ts": "2026-12-16T19:23:47+00:00",
+   "date": "Dec 16",
+   "title": "Epstein Files Transparency Act II to become law at midnight unless Trump vetoes it",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
   },
   {
    "ts": "2026-12-15T20:55:51+00:00",
@@ -21,13 +35,6 @@
    "title": "‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html"
-  },
-  {
-   "ts": "2026-12-15T08:03:03-05:00",
-   "date": "Dec 15",
-   "title": "House Oversight Democrats vow to continue Epstein probe in new Congress",
-   "source": "ABC News",
-   "url": "https://abcnews.com/US/house-oversight-democrats-vow-continue-epstein-probe-new/story?id=138922073"
   },
   {
    "ts": "2026-12-14T16:57:48+00:00",
@@ -49,13 +56,6 @@
    "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files"
-  },
-  {
-   "ts": "2026-12-04T12:00:53+00:00",
-   "date": "Dec 4",
-   "title": "Trump faces the Epstein files … again | Politics Weekly America",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/video/2026/dec/04/trump-faces-the-epstein-files-again-politics-weekly-america"
   }
  ]
 }
