@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-16T21:46+00:00",
+ "updated": "2026-12-17T02:29+00:00",
  "items": [
-  {
-   "ts": "2026-12-16T20:57:44+00:00",
-   "date": "Dec 16",
-   "title": "New Epstein files bill set to become law, despite Trump inaction",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
-  },
-  {
-   "ts": "2026-12-16T20:32:15+00:00",
-   "date": "Dec 16",
-   "title": "Watch live: Massie speaks as clock ticks for Trump move on second Epstein files bill",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference/"
-  },
   {
    "ts": "2026-12-16T19:23:47+00:00",
    "date": "Dec 16",
@@ -56,6 +42,13 @@
    "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files"
+  },
+  {
+   "ts": "2026-12-04T12:00:53+00:00",
+   "date": "Dec 4",
+   "title": "Trump faces the Epstein files … again | Politics Weekly America",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/video/2026/dec/04/trump-faces-the-epstein-files-again-politics-weekly-america"
   }
  ]
 }
