@@ -1,19 +1,40 @@
 {
- "updated": "2026-12-18T18:58+00:00",
+ "updated": "2026-12-18T22:51+00:00",
  "items": [
   {
-   "ts": "2026-12-18T18:46:45+00:00",
+   "ts": "2026-12-18T22:38:29+00:00",
    "date": "Dec 18",
    "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie: US politics live",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
   },
   {
-   "ts": "2026-12-18T18:17:54+00:00",
+   "ts": "2026-12-18T22:12:04+00:00",
+   "date": "Dec 18",
+   "title": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/"
+  },
+  {
+   "ts": "2026-12-18T21:35:59+00:00",
+   "date": "Dec 18",
+   "title": "‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii"
+  },
+  {
+   "ts": "2026-12-18T20:11:04+00:00",
    "date": "Dec 18",
    "title": "Congress Stands Up to Trump on the Epstein Files",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html"
+  },
+  {
+   "ts": "2026-12-18T19:13:23+00:00",
+   "date": "Dec 18",
+   "title": "Lone MAGA Senator Roasted Online Over Epstein Vote",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/lone-maga-senator-tommy-tuberville-roasted-online-over-epstein-vote"
   },
   {
    "ts": "2026-12-18T18:09:16+00:00",
@@ -23,39 +44,18 @@
    "url": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors"
   },
   {
-   "ts": "2026-12-18T16:43:38+00:00",
+   "ts": "2026-12-18T17:06:52+00:00",
    "date": "Dec 18",
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+   "title": "Trump, 80, Touts His Epstein Veto After It’s Already Dead",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-80-touts-his-epstein-veto-after-its-already-dead"
   },
   {
-   "ts": "2026-12-18T16:30:00+00:00",
+   "ts": "2026-12-18T16:56:51+00:00",
    "date": "Dec 18",
-   "title": "Decoding Trump’s Epstein veto: Executive privilege or self-protection?",
-   "source": "The Hill",
-   "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/"
-  },
-  {
-   "ts": "2026-12-18T15:42:13+00:00",
-   "date": "Dec 18",
-   "title": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/culture/2026/dec/18/jimmy-kimmel-epstein-veto-trump"
-  },
-  {
-   "ts": "2026-12-18T13:32:00-05:00",
-   "date": "Dec 18",
-   "title": "Johnson defends Trump's Epstein bill veto, believes there's no smoking gun in files",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/video/johnson-defends-trumps-epstein-bill-veto-says-no-smoking-gun-files/"
-  },
-  {
-   "ts": "2026-12-18T12:35:52-05:00",
-   "date": "Dec 18",
-   "title": "AI reassembles shredded Epstein files, provoking privacy questions",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/video/ai-reassembles-shredded-epstein-files-provoking-privacy-questions/"
+   "title": "Former Trump Loyalist Thinks President Is in Epstein Files",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/former-trump-loyalist-marjorie-taylor-greene-thinks-hes-implicated-in-epstein-files"
   }
  ]
 }
