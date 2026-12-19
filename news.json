@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-19T18:29+00:00",
+ "updated": "2026-12-19T22:13+00:00",
  "items": [
+  {
+   "ts": "2026-12-19T21:48:06+00:00",
+   "date": "Dec 19",
+   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+  },
+  {
+   "ts": "2026-12-19T20:38:17+00:00",
+   "date": "Dec 19",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-19T17:18:56+00:00",
    "date": "Dec 19",
@@ -14,13 +28,6 @@
    "title": "Trump’s Way of Doing Things Is Over",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
-  },
-  {
-   "ts": "2026-12-19T13:52:52+00:00",
-   "date": "Dec 19",
-   "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
-   "source": "The Hill",
-   "url": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/"
   },
   {
    "ts": "2026-12-19T12:00:19+00:00",
@@ -37,13 +44,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
   },
   {
-   "ts": "2026-12-19T11:00:00+00:00",
-   "date": "Dec 19",
-   "title": "Trump, DOJ eye constitutional battle over Epstein law",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
-  },
-  {
    "ts": "2026-12-19T10:44:00-05:00",
    "date": "Dec 19",
    "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
@@ -51,11 +51,11 @@
    "url": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
   },
   {
-   "ts": "2026-12-19T08:18:24-05:00",
+   "ts": "2026-12-19T07:37:24-05:00",
    "date": "Dec 19",
-   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
   }
  ]
 }
