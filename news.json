@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-19T14:15+00:00",
+ "updated": "2026-12-19T18:29+00:00",
  "items": [
+  {
+   "ts": "2026-12-19T17:18:56+00:00",
+   "date": "Dec 19",
+   "title": "Melania Reacts to Stunning Claim She Worked for Epstein",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/melania-lashes-out-at-gop-rep-thomas-massie-over-epstein-lies"
+  },
+  {
+   "ts": "2026-12-19T17:11:27+00:00",
+   "date": "Dec 19",
+   "title": "Trump’s Way of Doing Things Is Over",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
+  },
   {
    "ts": "2026-12-19T13:52:52+00:00",
    "date": "Dec 19",
    "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
    "source": "The Hill",
    "url": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/"
-  },
-  {
-   "ts": "2026-12-19T12:00:27+00:00",
-   "date": "Dec 19",
-   "title": "A Lame-Duck Trump Faces a Changing World",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
   },
   {
    "ts": "2026-12-19T12:00:19+00:00",
@@ -37,25 +44,18 @@
    "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
   },
   {
+   "ts": "2026-12-19T10:44:00-05:00",
+   "date": "Dec 19",
+   "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
+  },
+  {
    "ts": "2026-12-19T08:18:24-05:00",
    "date": "Dec 19",
    "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
-  },
-  {
-   "ts": "2026-12-19T08:16:00-05:00",
-   "date": "Dec 19",
-   "title": "Blanche says DOJ will challenge new Epstein files law in court",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
-  },
-  {
-   "ts": "2026-12-19T07:37:24-05:00",
-   "date": "Dec 19",
-   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
   }
  ]
 }
