@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-19T22:13+00:00",
+ "updated": "2026-12-20T01:02+00:00",
  "items": [
   {
-   "ts": "2026-12-19T21:48:06+00:00",
-   "date": "Dec 19",
+   "ts": "2026-12-20T00:28:47+00:00",
+   "date": "Dec 20",
    "title": "JD Vance Is Jeered During Speech at Conservative Conference",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+  },
+  {
+   "ts": "2026-12-19T23:23:04+00:00",
+   "date": "Dec 19",
+   "title": "Trump Can Get Away With Everything Except Epstein: Author",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-can-get-away-with-everything-except-epstein-author"
   },
   {
    "ts": "2026-12-19T20:38:17+00:00",
@@ -49,13 +56,6 @@
    "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
    "source": "CBS News",
    "url": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
-  },
-  {
-   "ts": "2026-12-19T07:37:24-05:00",
-   "date": "Dec 19",
-   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
   }
  ]
 }
