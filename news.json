@@ -1,12 +1,40 @@
 {
- "updated": "2026-12-20T01:02+00:00",
+ "updated": "2026-12-20T06:28+00:00",
  "items": [
   {
-   "ts": "2026-12-20T00:28:47+00:00",
+   "ts": "2026-12-20T05:06:24+00:00",
+   "date": "Dec 20",
+   "title": "Trump’s Nastiest Goon Puts Bonkers Spin on Epstein Defeat",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/steven-cheung-trumps-nastiest-goon-puts-bonkers-spin-on-presidents-epstein-defeat"
+  },
+  {
+   "ts": "2026-12-20T05:02:02+00:00",
    "date": "Dec 20",
    "title": "JD Vance Is Jeered During Speech at Conservative Conference",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+  },
+  {
+   "ts": "2026-12-20T05:00:56+00:00",
+   "date": "Dec 20",
+   "title": "What happened next: the Peter Mandelson vetting scandal: and the downfall of Keir Starmer",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer"
+  },
+  {
+   "ts": "2026-12-20T02:51:12+00:00",
+   "date": "Dec 20",
+   "title": "Trump Posts Arch AI Slop as Melania Battles Epstein Claims",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-posts-arch-ai-slop-as-melania-battles-epstein-claims"
+  },
+  {
+   "ts": "2026-12-20T00:34:13+00:00",
+   "date": "Dec 20",
+   "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
   },
   {
    "ts": "2026-12-19T23:23:04+00:00",
@@ -23,39 +51,11 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "ts": "2026-12-19T17:18:56+00:00",
-   "date": "Dec 19",
-   "title": "Melania Reacts to Stunning Claim She Worked for Epstein",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/melania-lashes-out-at-gop-rep-thomas-massie-over-epstein-lies"
-  },
-  {
    "ts": "2026-12-19T17:11:27+00:00",
    "date": "Dec 19",
    "title": "Trump’s Way of Doing Things Is Over",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
-  },
-  {
-   "ts": "2026-12-19T12:00:19+00:00",
-   "date": "Dec 19",
-   "title": "Trump Is Scrooged",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
-  },
-  {
-   "ts": "2026-12-19T11:00:34+00:00",
-   "date": "Dec 19",
-   "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
-  },
-  {
-   "ts": "2026-12-19T10:44:00-05:00",
-   "date": "Dec 19",
-   "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
   }
  ]
 }
