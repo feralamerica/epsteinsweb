@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21T09:01+00:00",
+ "updated": "2026-12-21T19:05+00:00",
  "items": [
+  {
+   "ts": "2026-12-21T17:10:00+00:00",
+   "date": "Dec 21",
+   "title": "Kennedy on releasing Epstein files: ‘Let it rip’",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/"
+  },
+  {
+   "ts": "2026-12-21T17:00:57+00:00",
+   "date": "Dec 21",
+   "title": "Johnson accuses members of using Epstein files 'for raw partisan political purposes'",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/house/6295003-mike-johnson-criticizes-epstein-files-push/"
+  },
+  {
+   "ts": "2026-12-21T11:00:14+00:00",
+   "date": "Dec 21",
+   "title": "The Web of Influence Revealed in the Epstein Files",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html"
+  },
   {
    "ts": "2026-12-20T23:10:52+00:00",
    "date": "Dec 20",
@@ -30,32 +51,11 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "ts": "2026-12-20T16:33:38+00:00",
+   "ts": "2026-12-20T15:02:33+00:00",
    "date": "Dec 20",
-   "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
+   "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
    "source": "NBC News",
-   "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611"
-  },
-  {
-   "ts": "2026-12-20T07:02:57-05:00",
-   "date": "Dec 20",
-   "title": "Politics chat: Republicans break with Trump on the Epstein files",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
-  },
-  {
-   "ts": "2026-12-20T05:06:24+00:00",
-   "date": "Dec 20",
-   "title": "Trump’s Nastiest Goon Puts Bonkers Spin on Epstein Defeat",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/steven-cheung-trumps-nastiest-goon-puts-bonkers-spin-on-presidents-epstein-defeat"
-  },
-  {
-   "ts": "2026-12-20T05:00:56+00:00",
-   "date": "Dec 20",
-   "title": "What happened next: the Peter Mandelson vetting scandal: and the downfall of Keir Starmer",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer"
+   "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691"
   }
  ]
 }
