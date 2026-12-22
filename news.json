@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-21T19:05+00:00",
+ "updated": "2026-12-22T01:31+00:00",
  "items": [
   {
-   "ts": "2026-12-21T17:10:00+00:00",
+   "ts": "2026-12-21T20:48:31+00:00",
    "date": "Dec 21",
-   "title": "Kennedy on releasing Epstein files: ‘Let it rip’",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/"
+   "title": "Melania’s Aide Drags Her Back Into Epstein Headlines",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/melanias-aide-marc-beckman-drags-her-back-into-jeffrey-epstein-headlines"
   },
   {
-   "ts": "2026-12-21T17:00:57+00:00",
+   "ts": "2026-12-21T17:53:27-05:00",
    "date": "Dec 21",
-   "title": "Johnson accuses members of using Epstein files 'for raw partisan political purposes'",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/house/6295003-mike-johnson-criticizes-epstein-files-push/"
+   "title": "Rep. Ro Khanna on the Epstein files, Congress' override of Trump's veto",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/video/rep-ro-khanna-on-the-epstein-files-congress-override-of-trumps-veto/"
+  },
+  {
+   "ts": "2026-12-21T15:23:58-05:00",
+   "date": "Dec 21",
+   "title": "The lawsuits are starting. When could we see more Epstein files?",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
   },
   {
    "ts": "2026-12-21T11:00:14+00:00",
@@ -49,13 +56,6 @@
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-20T15:02:33+00:00",
-   "date": "Dec 20",
-   "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691"
   }
  ]
 }
