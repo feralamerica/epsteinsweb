@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T17:23+00:00",
+ "updated": "2026-12-23T23:05+00:00",
  "items": [
+  {
+   "ts": "2026-12-23T21:36:01+00:00",
+   "date": "Dec 23",
+   "title": "Rep Reveals Trump DOJ’s Bonkers Epstein Files Excuse",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/democratic-pennsylvania-rep-madeleine-dean-reveals-trump-dojs-bonkers-epstein-files-excuse"
+  },
   {
    "ts": "2026-12-23T10:15:40-05:00",
    "date": "Dec 23",
@@ -49,13 +56,6 @@
    "title": "Trump Is Scrooged",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
-  },
-  {
-   "ts": "2026-12-19T11:00:34+00:00",
-   "date": "Dec 19",
-   "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
   }
  ]
 }
