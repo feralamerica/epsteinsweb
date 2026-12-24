@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-24T16:55+00:00",
+ "updated": "2026-12-24T21:58+00:00",
  "items": [
-  {
-   "ts": "2026-12-24T13:27:04+00:00",
-   "date": "Dec 24",
-   "title": "Live updates: Blanche faces Epstein records deadline",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/"
-  },
   {
    "ts": "2026-12-24T12:48:22+00:00",
    "date": "Dec 24",
@@ -56,6 +49,13 @@
    "title": "Trump’s Way of Doing Things Is Over",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
+  },
+  {
+   "ts": "2026-12-19T12:00:19+00:00",
+   "date": "Dec 19",
+   "title": "Trump Is Scrooged",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
   }
  ]
 }
