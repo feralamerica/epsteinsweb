@@ -83,7 +83,7 @@ header .byfa{display:none}
 <div style="margin-top: 30px; background: #0f2650; border: 1px solid #1f3f74; border-radius: 16px; padding: 22px 24px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px">
 <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase; display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #4dd0a7; box-shadow: 0 0 0 4px rgba(77,208,167,.2)"></span>Latest headlines</h2>
-<span style="font-size: 12.5px; color: #aab7d1">Updated {{updated}}</span>
+<span style="font-size: 12.5px; color: #aab7d1">{{status}}</span>
 </div>
 <ol class="feed" style="list-style: none; margin: 0; padding: 0">
 <sc-for list="{{feed}}" as="f" hint-placeholder-count="5">
@@ -168,17 +168,22 @@ header .byfa{display:none}
 <script>
 
 class Component extends DCLogic {
+  // Headlines come from news.json, which .github/workflows/update-news.yml refreshes.
+  componentDidMount() {
+    fetch('news.json?t=' + Date.now(), { cache: 'no-store' })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => {
+        const feed = (d.items || []).filter((i) => i.title && /^https:\/\//.test(i.url));
+        if (!feed.length) throw new Error('empty');
+        const when = new Date(d.updated).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+        this.setState({ feed, status: 'Updated ' + when });
+      })
+      .catch(() => this.setState({ status: 'Headlines did not load. Refresh the page to try again.' }));
+  }
   renderVals() {
     return {
-      updated: 'Oct 9, 2026',
-      feed: [
-        { date: 'Oct 9', title: 'How the Epstein files became a $35 million midterm attack weapon', source: 'CNN', url: 'https://www.cnn.com/2026/10/09/politics/epstein-files-midterm-ads' },
-        { date: 'Oct 8', title: 'Former Prince Andrew scores legal win in Epstein-linked case', source: 'CTV News', url: 'https://www.ctvnews.ca/canada/royal-family/article/former-prince-andrew-scores-legal-win-in-epstein-linked-case/' },
-        { date: 'Oct 8', title: 'Botstein resigns from Bard after damning email ties him to Epstein', source: 'Mid Hudson News', url: 'https://midhudsonnews.com/2026/10/08/botstein-resigns-from-bard-after-damning-email-ties-him-to-epstein-2/' },
-        { date: 'Oct 7', title: 'Former models and Epstein survivors are tracing a pattern of abuse across borders', source: 'Ms. Magazine', url: 'https://msmagazine.com/2026/10/07/epstein-survivors-modeling-industry-france-investigations/' },
-        { date: 'Oct 2', title: 'Ashley Hinson voted for Epstein files’ release. What’s behind Democrats’ messaging to the contrary?', source: 'PolitiFact', url: 'https://politifact.com/factchecks/2026/oct/02/winsenate/ashley-hinson-votes-epstein-files/' },
-        { date: 'Sep 11', title: '“Survivors have answered enough”: The Epstein Reading Room takes survivors’ fight on the road', source: 'Ms. Magazine', url: 'https://msmagazine.com/2026/09/11/epstein-reading-room-virginia-giuffre-survivors-justice/' }
-      ],
+      status: this.state.status || 'Loading…',
+      feed: this.state.feed || [],
       stops: ['Dallas', 'Omaha', 'Des Moines', 'Iowa City', 'Cedar Rapids'],
       classics: [
         { year: '2002', outlet: 'New York Magazine', title: 'Jeffrey Epstein: International Moneyman of Mystery', byline: 'By Landon Thomas Jr.', why: 'The first big profile of Epstein’s money and his famous friends. It carries Trump’s quote that Epstein liked women "on the younger side."', url: 'https://nymag.com/nymetro/news/people/n_7912/' },

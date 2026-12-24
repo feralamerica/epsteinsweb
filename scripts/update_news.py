@@ -31,7 +31,7 @@ FEEDS = [
 ]
 KEYWORDS = re.compile(r"\b(epstein|ghislaine|maxwell)\b", re.I)
 # Headlines that name a survivor are skipped entirely.
-SURVIVORS = re.compile(r"giuffre|virginia roberts|maria farmer|annie farmer|sarah ransome|courtney wild|jennifer araoz|johanna sjoberg|chauntae davies|michelle licata|juliette bryant|rina oh|haley robson|teala davies|marijke chartouni|liz stein|jess michaels|dani bensky|marina lacerda|lisa phillips", re.I)
+SURVIVORS = re.compile(r"giuffre|virginia roberts|maria farmer|annie farmer|sarah ransome|courtney wild|jennifer araoz|johanna sjoberg|chauntae davies|michelle licata|juliette bryant|rina oh|haley robson|teala davies|marijke chartouni|liz stein|jess michaels|dani bensky|marina lacerda|lisa phillips|de georgiou|anouska", re.I)
 MAX_ITEMS = 8
 MAX_AGE_DAYS = 14
 UA = "Mozilla/5.0 (compatible; EpsteinsWebNews/1.0; +https://epsteinsweb.com)"
@@ -45,8 +45,8 @@ def fetch(url):
 
 def clean(t):
     t = html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
-    t = re.sub(r"\s*[—–]\s*", ": ", t, count=1)  # site style: no em or en dashes
-    t = re.sub(r"\s*[—–]\s*", ", ", t)
+    # site style: no em or en dashes. One dash becomes a colon, a pair becomes commas
+    t = re.sub(r"\s*[—–]\s*", ": " if len(re.findall("[—–]", t)) == 1 else ", ", t)
     return re.sub(r"\s+", " ", t)
 
 
