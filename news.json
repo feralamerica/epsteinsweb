@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T10:41+00:00",
+ "updated": "2026-12-24T16:55+00:00",
  "items": [
+  {
+   "ts": "2026-12-24T13:27:04+00:00",
+   "date": "Dec 24",
+   "title": "Live updates: Blanche faces Epstein records deadline",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/"
+  },
+  {
+   "ts": "2026-12-24T12:48:22+00:00",
+   "date": "Dec 24",
+   "title": "Trump Hit With Damning Verdict Over Epstein Files Fiasco",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/trump-hit-with-damning-verdict-over-epstein-files-fiasco"
+  },
   {
    "ts": "2026-12-23T21:36:01+00:00",
    "date": "Dec 23",
@@ -42,20 +56,6 @@
    "title": "Trump’s Way of Doing Things Is Over",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
-  },
-  {
-   "ts": "2026-12-19T12:00:19+00:00",
-   "date": "Dec 19",
-   "title": "Trump Is Scrooged",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
-  },
-  {
-   "ts": "2026-12-19T11:00:34+00:00",
-   "date": "Dec 19",
-   "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
   }
  ]
 }
