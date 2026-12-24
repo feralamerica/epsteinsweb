@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:21+00:00",
+ "updated": "2026-12-24T10:41+00:00",
  "items": [
   {
    "ts": "2026-12-23T21:36:01+00:00",
@@ -14,13 +14,6 @@
    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
-  },
-  {
-   "ts": "2026-12-22T16:47:05+00:00",
-   "date": "Dec 22",
-   "title": "Epstein-Linked Trump Pal Squirms as Ex Spills to GOP Rebel",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/epstein-linked-trump-pal-paolo-zampolli-squirms-as-ex-amanda-ungaro-spills-to-thomas-massie"
   },
   {
    "ts": "2026-12-21T11:00:14+00:00",
@@ -56,6 +49,13 @@
    "title": "Trump Is Scrooged",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
+  },
+  {
+   "ts": "2026-12-19T11:00:34+00:00",
+   "date": "Dec 19",
+   "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
   }
  ]
 }
