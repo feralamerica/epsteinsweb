@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T09:30+00:00",
+ "updated": "2026-12-25T16:51+00:00",
  "items": [
+  {
+   "ts": "2026-12-25T12:00:54+00:00",
+   "date": "Dec 25",
+   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  },
   {
    "ts": "2026-12-25T03:52:10+00:00",
    "date": "Dec 25",
@@ -49,13 +56,6 @@
    "title": "What happened next: the Peter Mandelson vetting scandal: and the downfall of Keir Starmer",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer"
-  },
-  {
-   "ts": "2026-12-19T17:11:27+00:00",
-   "date": "Dec 19",
-   "title": "Trump’s Way of Doing Things Is Over",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
   }
  ]
 }
