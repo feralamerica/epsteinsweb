@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T15:40+00:00",
+ "updated": "2026-12-26T19:44+00:00",
  "items": [
+  {
+   "ts": "2026-12-26T17:24:42+00:00",
+   "date": "Dec 26",
+   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
+  },
   {
    "ts": "2026-12-26T11:00:20+00:00",
    "date": "Dec 26",
@@ -49,13 +56,6 @@
    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
-  },
-  {
-   "ts": "2026-12-21T11:00:14+00:00",
-   "date": "Dec 21",
-   "title": "The Web of Influence Revealed in the Epstein Files",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html"
   }
  ]
 }
