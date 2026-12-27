@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:52+00:00",
+ "updated": "2026-12-27T10:13+00:00",
  "items": [
   {
    "ts": "2026-12-26T17:24:42+00:00",
@@ -44,18 +44,18 @@
    "url": "https://www.thedailybeast.com/democratic-pennsylvania-rep-madeleine-dean-reveals-trump-dojs-bonkers-epstein-files-excuse"
   },
   {
-   "ts": "2026-12-23T10:15:40-05:00",
-   "date": "Dec 23",
-   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
-  },
-  {
    "ts": "2026-12-21T11:00:14+00:00",
    "date": "Dec 21",
    "title": "The Web of Influence Revealed in the Epstein Files",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html"
+  },
+  {
+   "ts": "2026-12-19T17:11:27+00:00",
+   "date": "Dec 19",
+   "title": "Trump’s Way of Doing Things Is Over",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
   }
  ]
 }
