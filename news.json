@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:07+00:00",
+ "updated": "2026-12-27T21:26+00:00",
  "items": [
   {
    "ts": "2026-12-26T17:24:42+00:00",
@@ -37,13 +37,6 @@
    "url": "https://www.thedailybeast.com/trump-hit-with-damning-verdict-over-epstein-files-fiasco"
   },
   {
-   "ts": "2026-12-23T21:36:01+00:00",
-   "date": "Dec 23",
-   "title": "Rep Reveals Trump DOJ’s Bonkers Epstein Files Excuse",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/democratic-pennsylvania-rep-madeleine-dean-reveals-trump-dojs-bonkers-epstein-files-excuse"
-  },
-  {
    "ts": "2026-12-21T11:00:14+00:00",
    "date": "Dec 21",
    "title": "The Web of Influence Revealed in the Epstein Files",
@@ -56,6 +49,13 @@
    "title": "Trump’s Way of Doing Things Is Over",
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
+  },
+  {
+   "ts": "2026-12-19T12:00:19+00:00",
+   "date": "Dec 19",
+   "title": "Trump Is Scrooged",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
   }
  ]
 }
