@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T00:36+00:00",
+ "updated": "2026-12-30T07:18+00:00",
  "items": [
+  {
+   "ts": "2026-12-28T16:34:50+00:00",
+   "date": "Dec 28",
+   "title": "C-SPAN Callers Accuse Trump of Jaw-Dropping Epstein Link to Cuba",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/c-span-callers-accuse-trump-of-jaw-dropping-epstein-link-to-cuba"
+  },
   {
    "ts": "2026-12-26T17:24:42+00:00",
    "date": "Dec 26",
@@ -49,13 +56,6 @@
    "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
    "source": "Los Angeles Times",
    "url": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war"
-  },
-  {
-   "ts": "2026-12-17T15:56:45+00:00",
-   "date": "Dec 17",
-   "title": "Congress overrides Trump's veto of bill to release more Epstein files",
-   "source": "Los Angeles Times",
-   "url": "https://www.latimes.com/politics/story/2026-12-17/house-overrides-trumps-veto-of-bill-to-release-more-epstein-files"
   }
  ]
 }
