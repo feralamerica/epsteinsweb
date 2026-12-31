@@ -1,12 +1,33 @@
 {
- "updated": "2026-12-31T09:23+00:00",
+ "updated": "2026-12-31T17:31+00:00",
  "items": [
   {
-   "ts": "2026-12-31T02:02:13+00:00",
+   "ts": "2026-12-31T10:47:07+00:00",
    "date": "Dec 31",
-   "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/nightly-news/video/new-report-sheds-light-on-jeffrey-epstein-s-secluded-new-mexico-ranch-276125253778"
+   "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
+  },
+  {
+   "ts": "2026-12-31T10:11:44+00:00",
+   "date": "Dec 31",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-31T10:11:00+00:00",
+   "date": "Dec 31",
+   "title": "Epstein 'trafficked woman from Britain to New Mexico ranch', new report claims",
+   "source": "Sky News",
+   "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
+  },
+  {
+   "ts": "2026-12-31T07:23:21-05:00",
+   "date": "Dec 31",
+   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
   },
   {
    "ts": "2026-12-31T01:09:30+00:00",
@@ -14,27 +35,6 @@
    "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
-  },
-  {
-   "ts": "2026-12-31T01:07:16+00:00",
-   "date": "Dec 31",
-   "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
-  },
-  {
-   "ts": "2026-12-30T19:44:46-05:00",
-   "date": "Dec 30",
-   "title": "New Mexico report finds state authorities failed to investigate Epstein",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
-  },
-  {
-   "ts": "2026-12-30T19:21:09+00:00",
-   "date": "Dec 30",
-   "title": "TV Star Reveals How Epstein Obsession Led to Shock Diagnosis",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/obsessed/busy-philipps-reveals-how-epstein-obsession-led-to-shock-diagnosis"
   },
   {
    "ts": "2026-12-30T19:13:01-05:00",
@@ -51,11 +51,11 @@
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
   },
   {
-   "ts": "2026-12-26T17:24:42+00:00",
-   "date": "Dec 26",
-   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
+   "ts": "2026-12-28T16:34:50+00:00",
+   "date": "Dec 28",
+   "title": "C-SPAN Callers Accuse Trump of Jaw-Dropping Epstein Link to Cuba",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/c-span-callers-accuse-trump-of-jaw-dropping-epstein-link-to-cuba"
   }
  ]
 }
