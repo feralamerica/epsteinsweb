@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-30T21:40+00:00",
+ "updated": "2026-12-31T01:58+00:00",
  "items": [
+  {
+   "ts": "2026-12-31T01:09:30+00:00",
+   "date": "Dec 31",
+   "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+  },
+  {
+   "ts": "2026-12-31T01:07:16+00:00",
+   "date": "Dec 31",
+   "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+  },
+  {
+   "ts": "2026-12-30T19:44:46-05:00",
+   "date": "Dec 30",
+   "title": "New Mexico report finds state authorities failed to investigate Epstein",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
+  },
+  {
+   "ts": "2026-12-30T19:13:01-05:00",
+   "date": "Dec 30",
+   "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+   "source": "PBS News",
+   "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
+  },
+  {
+   "ts": "2026-12-30T17:44:09-05:00",
+   "date": "Dec 30",
+   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+  },
   {
    "ts": "2026-12-28T16:34:50+00:00",
    "date": "Dec 28",
@@ -21,41 +56,6 @@
    "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy"
-  },
-  {
-   "ts": "2026-12-25T12:00:54+00:00",
-   "date": "Dec 25",
-   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
-  },
-  {
-   "ts": "2026-12-21T11:00:14+00:00",
-   "date": "Dec 21",
-   "title": "The Web of Influence Revealed in the Epstein Files",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html"
-  },
-  {
-   "ts": "2026-12-19T17:11:27+00:00",
-   "date": "Dec 19",
-   "title": "Trump’s Way of Doing Things Is Over",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html"
-  },
-  {
-   "ts": "2026-12-19T12:00:19+00:00",
-   "date": "Dec 19",
-   "title": "Trump Is Scrooged",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
-  },
-  {
-   "ts": "2026-12-18T23:45:44+00:00",
-   "date": "Dec 18",
-   "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
-   "source": "Los Angeles Times",
-   "url": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war"
   }
  ]
 }
