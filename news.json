@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T01:58+00:00",
+ "updated": "2026-12-31T09:23+00:00",
  "items": [
+  {
+   "ts": "2026-12-31T02:02:13+00:00",
+   "date": "Dec 31",
+   "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/nightly-news/video/new-report-sheds-light-on-jeffrey-epstein-s-secluded-new-mexico-ranch-276125253778"
+  },
   {
    "ts": "2026-12-31T01:09:30+00:00",
    "date": "Dec 31",
@@ -23,6 +30,13 @@
    "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
   },
   {
+   "ts": "2026-12-30T19:21:09+00:00",
+   "date": "Dec 30",
+   "title": "TV Star Reveals How Epstein Obsession Led to Shock Diagnosis",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/obsessed/busy-philipps-reveals-how-epstein-obsession-led-to-shock-diagnosis"
+  },
+  {
    "ts": "2026-12-30T19:13:01-05:00",
    "date": "Dec 30",
    "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
@@ -37,25 +51,11 @@
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
   },
   {
-   "ts": "2026-12-28T16:34:50+00:00",
-   "date": "Dec 28",
-   "title": "C-SPAN Callers Accuse Trump of Jaw-Dropping Epstein Link to Cuba",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/c-span-callers-accuse-trump-of-jaw-dropping-epstein-link-to-cuba"
-  },
-  {
    "ts": "2026-12-26T17:24:42+00:00",
    "date": "Dec 26",
    "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
-  },
-  {
-   "ts": "2026-12-26T11:00:20+00:00",
-   "date": "Dec 26",
-   "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy"
   }
  ]
 }
