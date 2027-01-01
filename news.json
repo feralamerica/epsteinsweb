@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T03:47+00:00",
+ "updated": "2027-01-01T12:46+00:00",
  "items": [
+  {
+   "ts": "2027-01-01T10:47:15+00:00",
+   "date": "Jan 1",
+   "title": "Bill Clinton Accuses DOJ of Trump Family Epstein Coverup",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/bill-clinton-accuses-doj-of-protecting-trump-family"
+  },
   {
    "ts": "2026-12-31T17:41:23+00:00",
    "date": "Dec 31",
@@ -23,27 +30,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
   },
   {
-   "ts": "2026-12-31T10:11:44+00:00",
-   "date": "Dec 31",
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-31T10:11:00+00:00",
-   "date": "Dec 31",
-   "title": "Epstein 'trafficked woman from Britain to New Mexico ranch', new report claims",
-   "source": "Sky News",
-   "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
-  },
-  {
-   "ts": "2026-12-31T07:23:21-05:00",
-   "date": "Dec 31",
-   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
-  },
-  {
    "ts": "2026-12-31T01:09:30+00:00",
    "date": "Dec 31",
    "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
@@ -51,11 +37,25 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
   },
   {
-   "ts": "2026-12-30T19:21:09+00:00",
+   "ts": "2026-12-30T17:44:09-05:00",
    "date": "Dec 30",
-   "title": "TV Star Reveals How Epstein Obsession Led to Shock Diagnosis",
-   "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/obsessed/busy-philipps-reveals-how-epstein-obsession-led-to-shock-diagnosis"
+   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+  },
+  {
+   "ts": "2026-12-26T17:24:42+00:00",
+   "date": "Dec 26",
+   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
+  },
+  {
+   "ts": "2026-12-21T11:00:14+00:00",
+   "date": "Dec 21",
+   "title": "The Web of Influence Revealed in the Epstein Files",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html"
   }
  ]
 }
