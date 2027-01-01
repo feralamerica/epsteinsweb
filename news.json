@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-31T22:51+00:00",
+ "updated": "2027-01-01T03:47+00:00",
  "items": [
+  {
+   "ts": "2026-12-31T17:41:23+00:00",
+   "date": "Dec 31",
+   "title": "Republican Attorney General Blasts Trump Over Epstein Cover-Up",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/republican-attorney-general-blasts-trump-over-epstein-coverup"
+  },
+  {
+   "ts": "2026-12-31T16:31:15+00:00",
+   "date": "Dec 31",
+   "title": "Epstein’s Brags to Cops About Trump Ties Are Finally Exposed",
+   "source": "The Daily Beast",
+   "url": "https://www.thedailybeast.com/epstein-used-trump-connections-says-new-mexico-ranch-coverup-expose"
+  },
   {
    "ts": "2026-12-31T10:47:07+00:00",
    "date": "Dec 31",
@@ -37,25 +51,11 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
   },
   {
-   "ts": "2026-12-30T19:13:01-05:00",
+   "ts": "2026-12-30T19:21:09+00:00",
    "date": "Dec 30",
-   "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-   "source": "PBS News",
-   "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
-  },
-  {
-   "ts": "2026-12-30T17:44:09-05:00",
-   "date": "Dec 30",
-   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
-  },
-  {
-   "ts": "2026-12-28T16:34:50+00:00",
-   "date": "Dec 28",
-   "title": "C-SPAN Callers Accuse Trump of Jaw-Dropping Epstein Link to Cuba",
+   "title": "TV Star Reveals How Epstein Obsession Led to Shock Diagnosis",
    "source": "The Daily Beast",
-   "url": "https://www.thedailybeast.com/c-span-callers-accuse-trump-of-jaw-dropping-epstein-link-to-cuba"
+   "url": "https://www.thedailybeast.com/obsessed/busy-philipps-reveals-how-epstein-obsession-led-to-shock-diagnosis"
   }
  ]
 }
